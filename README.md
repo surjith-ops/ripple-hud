@@ -91,9 +91,6 @@ npm run tauri build
 ├── package.json                # Frontend scripts & dependencies
 ├── vite.config.ts              # Vite + Tailwind v4 configuration
 ├── LICENSE                     # MIT License
-├── docs/
-│   └── media/
-│       └── Ripple.mp4          # Demo clip showing Ripple HUD in action
 ├── scripts/
 │   └── test_smtc.ps1           # PowerShell diagnostic script for inspecting Windows SMTC sessions
 ├── tests/
