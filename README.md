@@ -4,7 +4,7 @@ An always-on-top, transparent, click-through Windows desktop overlay for real-ti
 
 ## Demo
 
-> **[Watch Demo Video (`docs/media/Ripple.mp4`)](docs/media/Ripple.mp4)** *(2.66 MB — opens in GitHub's video viewer)*
+https://github.com/user-attachments/assets/3f6a1ae6-8e85-4290-88ad-c2f75309578e
 
 ---
 
