@@ -2,6 +2,10 @@
 
 An always-on-top, transparent, click-through Windows desktop overlay for real-time synced lyrics and audio-reactive visuals, built with **Tauri v2**, **Rust**, **React 19**, and **TypeScript**.
 
+## Demo
+
+> **[Watch Demo Video (`docs/media/Ripple.mp4`)](docs/media/Ripple.mp4)** *(2.66 MB — opens in GitHub's video viewer)*
+
 ---
 
 ## Features
@@ -87,6 +91,9 @@ npm run tauri build
 ├── package.json                # Frontend scripts & dependencies
 ├── vite.config.ts              # Vite + Tailwind v4 configuration
 ├── LICENSE                     # MIT License
+├── docs/
+│   └── media/
+│       └── Ripple.mp4          # Demo clip showing Ripple HUD in action
 ├── scripts/
 │   └── test_smtc.ps1           # PowerShell diagnostic script for inspecting Windows SMTC sessions
 ├── tests/
