@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Sleek Dark Scrollbar for whole application and modal windows */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2e2e42 #101016;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101016;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e2e42;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3e3e58;
+}
+
+@layer utilities {
+  .mc-shadow {
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.85);
+  }
+  .mc-box-shadow {
+    box-shadow: 
+      inset -2px -2px 0px 0px #373737,
+      inset 2px 2px 0px 0px #ffffff,
+      2px 2px 0px 0px #000000;
+  }
+  .mc-tooltip-border {
+    border: 2px solid #28007f;
+    outline: 2px solid #100010;
+  }
+  .mc-gold {
+    color: #FFAA00;
+  }
+  .mc-diamond {
+    color: #55FFFF;
+  }
+  .mc-emerald {
+    color: #55FF55;
+  }
+  .mc-redstone {
+    color: #FF5555;
+  }
+}
